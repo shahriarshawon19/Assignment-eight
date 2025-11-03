@@ -1,0 +1,58 @@
+hero-io/
+│
+├── public/                      # Static assets
+│   ├── images/                  # Logos, banners, screenshots
+│   ├── icons/                   # App icons
+│   ├── favicon.ico
+│   └── manifest.json
+│
+├── src/
+│   ├── assets/                  # Extra static files (JSON data, fonts)
+│   │   └── data/
+│   │       ├── apps.json        # All app data (name, rating, size, etc.)
+│
+│   ├── components/              # Reusable UI components
+│   │   ├── Header.jsx
+│   │   ├── Footer.jsx
+│   │   ├── AppCard.jsx
+│   │   ├── SearchBar.jsx
+│   │   ├── RatingStars.jsx
+│   │   └── Pagination.jsx
+│
+│   ├── pages/                   # Page-level views (Next.js or React Router)
+│   │   ├── Home.jsx
+│   │   ├── AllApps.jsx
+│   │   ├── InstalledApps.jsx
+│   │   ├── AppDetails.jsx
+│   │   ├── NotFound.jsx
+│   │   └── ErrorPage.jsx
+│
+│   ├── routes/                  # App routing setup
+│   │   └── AppRouter.jsx
+│
+│   ├── context/                 # Global states (Installed apps, theme, etc.)
+│   │   ├── InstalledAppsContext.jsx
+│   │   └── ThemeContext.jsx
+│
+│   ├── hooks/                   # Custom React hooks
+│   │   ├── useFetchApps.js
+│   │   ├── useInstalledApps.js
+│   │   └── useSearch.js
+│
+│   ├── services/                # API or data services
+│   │   ├── api.js               # Fetch or mock data
+│   │   └── localStorage.js      # Handle install/uninstall state
+│
+│   ├── styles/                  # CSS / Tailwind / SCSS files
+│   │   ├── global.css
+│   │   └── components/
+│   │       └── appCard.css
+│
+│   ├── App.jsx                  # Root component
+│   ├── main.jsx                 # Entry point
+│   └── index.css
+│
+├── .gitignore
+├── package.json
+├── vite.config.js / next.config.js
+└── README.md
